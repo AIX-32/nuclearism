@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NUCLEARISM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quantico:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="bg"></canvas>
+  <div class="scrim"></div>
+
+  <main class="panel">
+    <h1>NUCLEARISM</h1>
+    <p class="desc">Upcoming first-person survival game. Mine, craft, build machines and wire power while the world grows more radioactive every day.</p>
+    <a class="btn" href="https://discord.gg/jX4Nm9Hq8P" target="_blank" rel="noopener">DISCORD</a>
+  </main>
+
+  <div class="pano-nav">
+    <button class="btn small" id="panoPrev" aria-label="Previous panorama">&lsaquo;</button>
+    <button class="btn small" id="panoNext" aria-label="Next panorama">&rsaquo;</button>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+    }
+  }
+  </script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

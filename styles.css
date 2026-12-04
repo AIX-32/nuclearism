@@ -1,0 +1,73 @@
+:root { --game-font: 'Quantico', ui-monospace, Menlo, Consolas, monospace; }
+
+* { box-sizing: border-box; }
+*, *::before, *::after { font-family: var(--game-font) !important; }
+
+html, body {
+  margin: 0; padding: 0; height: 100%; overflow: hidden;
+  background: #1b1b1b; color: #fff;
+}
+
+#bg {
+  position: absolute; inset: 0; z-index: 0;
+  width: 100%; height: 100%; display: block;
+  filter: blur(7px); transform: scale(1.06);
+  transition: opacity .22s ease;
+}
+
+.scrim {
+  position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.55) 45%, rgba(0,0,0,.35) 100%),
+    linear-gradient(0deg, rgba(0,0,0,.65) 0%, rgba(0,0,0,0) 45%);
+}
+
+main.panel {
+  position: relative; z-index: 1;
+  height: 100%; display: flex; flex-direction: column;
+  justify-content: flex-start;
+  padding: clamp(22px, 6vh, 64px) clamp(22px, 7vw, 110px);
+  gap: 10px;
+}
+
+main.panel > .btn {
+  margin-top: auto;
+  margin-bottom: 4vh;
+}
+
+h1 {
+  margin: 0;
+  font: 900 clamp(44px, 9vw, 104px)/0.95 ui-monospace, Menlo, Consolas, monospace;
+  letter-spacing: clamp(4px, 1.6vw, 16px);
+  text-shadow: 3px 3px #000, 7px 7px rgba(0,0,0,.25);
+}
+
+.desc {
+  margin: 0;
+  max-width: 520px;
+  font: 700 14px/1.5 ui-monospace, Menlo, Consolas, monospace;
+  letter-spacing: 1px; text-shadow: 1px 1px #111; color: #ddd;
+}
+
+.btn {
+  width: fit-content;
+  padding: 12px 14px;
+  font: 700 12px/1 ui-monospace, Menlo, Consolas, monospace;
+  letter-spacing: 2px; color: #fff;
+  background: rgba(0, 0, 0, .55);
+  border: 0;
+  text-shadow: 1px 1px #111; cursor: pointer;
+  text-decoration: none; text-align: left;
+  transition: background .1s steps(2, end), color .1s steps(2, end);
+  display: inline-block;
+}
+.btn:hover { background: rgba(0, 0, 0, .75); }
+.btn:active { transform: translateY(2px); }
+.btn.small { padding: 8px 12px; }
+
+.pano-nav {
+  position: absolute;
+  right: clamp(22px, 7vw, 110px);
+  bottom: clamp(22px, 6vh, 64px);
+  z-index: 2; display: flex; gap: 8px;
+}
